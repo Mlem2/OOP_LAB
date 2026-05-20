@@ -2,44 +2,56 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="7fca6273-3bcb-432d-b1c3-8ac7898a8350" name="Changes" comment="added HM">
-      <change beforePath="$PROJECT_DIR$/Lab01/EX2_2_5.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EX2_2_5.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EX2_2_6_1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EX2_2_6_1.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EX2_2_6_2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EX2_2_6_2.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EX2_2_6_3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EX2_2_6_3.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EX6_3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EX6_3.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EX6_4.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EX6_4.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EX6_5.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EX6_5.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EX6_6.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EX6_6.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EXChoosingOption.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EXChoosingOption.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EXInputFromKeyboard.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/EXInputFromKeyboard.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/FirstDialog.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/FirstDialog.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/HelloNameDialog.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/HelloNameDialog.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/HelloWorld.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/HelloWorld.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/ShowTwoNumbers.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/ShowTwoNumbers.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab01/answers.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab02/Answers.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab02/Design/AIMS Class Diagram.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab02/Design/Class AIMS.asta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab02/ReadingAssignment/Screenshot 2026-04-04 at 16.28.51.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab02/Requirement/AIMS UseCase Diagram.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab02/Requirement/UseCase AIMS.asta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab02/src/Aims.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab02/src/Cart.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab02/src/DigitalVideoDisc.java" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/Answers.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/Design/AIMS class diagram.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/Design/Class AIMS.asta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/ReadingAssignment/Screenshot 2026-04-04 at 16.28.51.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/Requirement/AIMS UseCase Diagram.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/Requirement/UseCase AIMS.asta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/src/hust/soict/dsai/aims/Aims.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/src/hust/soict/dsai/aims/cart/Cart.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/src/hust/soict/dsai/aims/media/Book.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/src/hust/soict/dsai/aims/media/CompactDisc.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/src/hust/soict/dsai/aims/media/Comparator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/src/hust/soict/dsai/aims/media/DigitalVideoDisc.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/src/hust/soict/dsai/aims/media/Disc.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/src/hust/soict/dsai/aims/media/Media.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/src/hust/soict/dsai/aims/media/MediaComparatorByCostTitle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/src/hust/soict/dsai/aims/media/MediaComparatorByTitleCost.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/src/hust/soict/dsai/aims/media/Playable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/src/hust/soict/dsai/aims/media/Track.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/src/hust/soict/dsai/aims/store/Store.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/src/hust/soict/dsai/test/cart/CartTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/src/hust/soict/dsai/test/disc/TestPassingParamater.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/src/hust/soict/dsai/test/polymorphism/PolymorphismTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/AimsProject/src/hust/soict/dsai/test/store/StoreTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/src/EX2_2_5.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/src/EX6_3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/src/EXChoosingOption.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/src/EXInputFromKeyboard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/src/FirstDialog.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/src/FirstDialog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/src/HelloNameDialog.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/src/HelloNameDialog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/src/HelloWorld.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/src/HelloWorld.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/src/ShowTwoNumbers.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/src/ShowTwoNumbers.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/src/hust/soict/dsai/garbage/ConcatenationInLoops.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/src/hust/soict/dsai/garbage/GarbageCreator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/src/hust/soict/dsai/garbage/NoGarbage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab04/OtherProjects/test.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -79,35 +91,38 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Application.ChoosingOption.executor": "Run",
-    "Application.ConcatenationInLoops.executor": "Run",
-    "Application.EX2_2_5.executor": "Run",
-    "Application.EX6_3.executor": "Run",
-    "Application.FirstDialog.executor": "Run",
-    "Application.GarbageCreator.executor": "Run",
-    "Application.HelloNameDialog.executor": "Run",
-    "Application.HelloWorld.executor": "Run",
-    "Application.InputFromKeyboard.executor": "Run",
-    "Application.NoGarbage.executor": "Run",
-    "Application.ShowTwoNumbers.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/Users/mlem/IdeaProjects/OOP_LAB",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Application.ChoosingOption.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ConcatenationInLoops.executor&quot;: &quot;Run&quot;,
+    &quot;Application.EX2_2_5.executor&quot;: &quot;Run&quot;,
+    &quot;Application.EX6_3.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FirstDialog.executor&quot;: &quot;Run&quot;,
+    &quot;Application.GarbageCreator.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HelloNameDialog.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HelloWorld.executor&quot;: &quot;Run&quot;,
+    &quot;Application.InputFromKeyboard.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NoGarbage.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ShowTwoNumbers.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/mlem/IdeaProjects/OOP_LAB/Lab04&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/Lab04" />
+    </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
       <recent name="$PROJECT_DIR$/src" />
@@ -146,6 +161,8 @@
       <workItem from="1774591152377" duration="6966000" />
       <workItem from="1774681628436" duration="133000" />
       <workItem from="1776603727470" duration="3194000" />
+      <workItem from="1779287058667" duration="69000" />
+      <workItem from="1779287144050" duration="449000" />
     </task>
     <task id="LOCAL-00001" summary="initial commit">
       <option name="closed" value="true" />
