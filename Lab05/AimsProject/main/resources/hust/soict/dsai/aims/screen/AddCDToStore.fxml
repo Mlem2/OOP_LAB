@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="450.0" prefWidth="650.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1">
+    <top>
+        <VBox BorderPane.alignment="CENTER">
+            <children>
+                <MenuBar>
+                    <menus>
+                        <Menu mnemonicParsing="false" text="Option">
+                            <items>
+                                <Menu mnemonicParsing="false" text="Update Store">
+                                    <items>
+                                        <MenuItem mnemonicParsing="false" onAction="#addBookPressed" text="Add Book" />
+                                        <MenuItem mnemonicParsing="false" text="Add CD" />
+                                        <MenuItem mnemonicParsing="false" onAction="#addDVDPressed" text="Add DVD" />
+                                    </items>
+                                </Menu>
+                                <MenuItem mnemonicParsing="false" onAction="#viewStorePressed" text="View Store" />
+                                <MenuItem mnemonicParsing="false" onAction="#viewCartPressed" text="View Cart" />
+                            </items>
+                        </Menu>
+                    </menus>
+                </MenuBar>
+
+                <HBox style="-fx-background-color: #f8f9fa; -fx-border-color: #e9ecef; -fx-border-width: 0 0 1 0;">
+                    <children>
+                        <Label text="Add CD" textFill="#692b2b">
+                            <font>
+                                <Font name="System Bold" size="28.0" />
+                            </font>
+                        </Label>
+                    </children>
+                    <padding>
+                        <Insets bottom="15.0" left="20.0" top="15.0" />
+                    </padding>
+                </HBox>
+            </children>
+        </VBox>
+    </top>
+
+    <center>
+        <GridPane hgap="20.0" vgap="15.0" BorderPane.alignment="CENTER">
+            <columnConstraints>
+                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="280.0" />
+                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="280.0" />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="60.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="60.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="60.0" vgrow="SOMETIMES" />
+            </rowConstraints>
+            <children>
+                <VBox spacing="10.0" GridPane.columnIndex="0" GridPane.rowIndex="0" GridPane.rowSpan="3">
+                    <children>
+                        <GridPane vgap="10.0">
+                            <columnConstraints>
+                                <ColumnConstraints hgrow="SOMETIMES" maxWidth="80.0" minWidth="10.0" prefWidth="70.0" />
+                                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" />
+                            </columnConstraints>
+                            <rowConstraints>
+                                <RowConstraints minHeight="10.0" prefHeight="35.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="35.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="35.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="35.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="35.0" vgrow="SOMETIMES" />
+                            </rowConstraints>
+                            <children>
+                                <Label text="Title" textFill="#495057"><font><Font name="System Bold" size="13.0" /></font></Label>
+                                <TextField fx:id="tfCDTitle" prefHeight="30.0" promptText="Enter CD title..." GridPane.columnIndex="1" />
+
+                                <Label text="Category" textFill="#495057" GridPane.rowIndex="1"><font><Font name="System Bold" size="13.0" /></font></Label>
+                                <TextField fx:id="tfCDCategory" prefHeight="30.0" promptText="Enter category..." GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                                <Label text="Cost" textFill="#495057" GridPane.rowIndex="2"><font><Font name="System Bold" size="13.0" /></font></Label>
+                                <TextField fx:id="tfCDCost" prefHeight="30.0" promptText="0.00" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                                <Label text="Director" textFill="#495057" GridPane.rowIndex="3"><font><Font name="System Bold" size="13.0" /></font></Label>
+                                <TextField fx:id="tfCDDirector" prefHeight="30.0" promptText="Enter director..." GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                                <Label text="Artist" textFill="#495057" GridPane.rowIndex="4"><font><Font name="System Bold" size="13.0" /></font></Label>
+                                <TextField fx:id="tfCDArtist" prefHeight="30.0" promptText="Enter artist..." GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                            </children>
+                        </GridPane>
+                    </children>
+                </VBox>
+
+                <VBox spacing="8.0" GridPane.columnIndex="1" GridPane.rowIndex="0" GridPane.rowSpan="3">
+                    <children>
+                        <Label text="Tracks" textFill="#495057">
+                            <font>
+                                <Font name="System Bold" size="13.0" />
+                            </font>
+                        </Label>
+                        <TableView fx:id="tblTrack" prefHeight="110.0" prefWidth="280.0">
+                            <columns>
+                                <TableColumn fx:id="colTrackTitle" prefWidth="150.0" text="Title" />
+                                <TableColumn fx:id="colTrackLength" prefWidth="110.0" text="Length" />
+                            </columns>
+                        </TableView>
+
+                        <GridPane hgap="10.0" vgap="5.0">
+                            <columnConstraints>
+                                <ColumnConstraints hgrow="SOMETIMES" maxWidth="60.0" minWidth="10.0" prefWidth="55.0" />
+                                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" />
+                            </columnConstraints>
+                            <rowConstraints>
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                            </rowConstraints>
+                            <children>
+                                <Label text="Title" textFill="#495057"><font><Font size="12.0" /></font></Label>
+                                <TextField fx:id="tfTrackTitle" prefHeight="25.0" promptText="Track title..." GridPane.columnIndex="1" />
+
+                                <Label text="Length" textFill="#495057" GridPane.rowIndex="1"><font><Font size="12.0" /></font></Label>
+                                <TextField fx:id="tfTrackLength" prefHeight="25.0" promptText="e.g., 180" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                            </children>
+                        </GridPane>
+
+                        <HBox alignment="CENTER_RIGHT">
+                            <children>
+                                <Button fx:id="btnAddTrack" mnemonicParsing="false" onAction="#btnAddTrackPressed" style="-fx-background-color: #e9ecef; -fx-text-fill: #495057; -fx-font-weight: bold; -fx-background-radius: 4; -fx-border-color: #ced4da; -fx-border-radius: 4;" text="Add Track" />
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+            </children>
+            <padding>
+                <Insets bottom="10.0" left="20.0" right="20.0" top="20.0" />
+            </padding>
+        </GridPane>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER_RIGHT" prefHeight="60.0" BorderPane.alignment="CENTER">
+            <children>
+                <Button fx:id="btnAdd" mnemonicParsing="false" onAction="#btnAddPressed" prefHeight="35.0" prefWidth="120.0" style="-fx-background-color: #692b2b; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 4;" text="Add CD" />
+            </children>
+            <padding>
+                <Insets bottom="15.0" right="20.0" top="5.0" />
+            </padding>
+        </HBox>
+    </bottom>
+</BorderPane>
